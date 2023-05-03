@@ -1,1 +1,1 @@
-* [Plataforma Balta](https://balta.io)
+* **[Plataforma Balta](https://balta.io)**
